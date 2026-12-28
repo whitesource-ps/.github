@@ -91,7 +91,7 @@ jobs:
 
     steps:
       - name: Restore whl
-        uses: actions/cache@v3
+        uses: actions/cache@v6
         with:
           path: dist/${{needs.build-and-test.outputs.min_py_ver}}/${{needs.build-and-test.outputs.tool_dir}}-${{needs.build-and-test.outputs.version}}-py3-none-any.whl
           key: ${{needs.build-and-test.outputs.min_py_ver}}_${{needs.build-and-test.outputs.tool_dir}}_${{ github.run_id }}
